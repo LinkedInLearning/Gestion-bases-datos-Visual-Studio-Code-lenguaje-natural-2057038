@@ -60,7 +60,7 @@ Reglas de organización:
 Echa un vistazo a mis otros cursos en [LinkedIn Learning](https://www.linkedin.com/learning/instructors/juanjo-luna).
 
 [0]: # (Replace these placeholder URLs with actual course URLs)
-[lil-course-url]: https://www.linkedin.com
-[lil-thumbnail-url]: https://media.licdn.com/dms/image/v2/D4E0DAQG0eDHsyOSqTA/learning-public-crop_675_1200/B4EZVdqqdwHUAY-/0/1741033220778?e=2147483647&v=beta&t=FxUDo6FA8W8CiFROwqfZKL_mzQhYx9loYLfjN-LNjgA
+[lil-course-url]: https://www.linkedin.com/learning/gestion-de-bases-de-datos-sql-desde-visual-studio-code-con-lenguaje-natural
+[lil-thumbnail-url]: https://media.licdn.com/dms/image/v2/D560DAQHDEmEbtxwPog/learning-public-crop_675_1200/B56Z0by8j7HIAY-/0/1774287833570?e=2147483647&v=beta&t=4jtSag_T4L0BTXeSix2qeCv4UqIX5T7yieSC4Qw9Jpc
 
 [1]: # (End of ES-Instruction ###############################################################################################)
